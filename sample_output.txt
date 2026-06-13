@@ -1,0 +1,28 @@
+=============================================
+      SIMPLE RECOMMENDATION SYSTEM
+=============================================
+
+Available Categories:
+- Movies
+- Music
+- Books
+- Games
+
+Enter a category or type 'exit' to quit: movies
+
+Available interests in Movies:
+- Action
+- Comedy
+- Horror
+- Romance
+
+Enter your interest: action
+
+Recommended Items for You:
+1. John Wick
+2. Mad Max: Fury Road
+3. Mission Impossible
+
+Do you want another recommendation? (yes/no): no
+
+Thank you for using the Recommendation System!
